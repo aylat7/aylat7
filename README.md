@@ -7,7 +7,6 @@ I currently conduct undergraduate research in quantum computing and machine lear
 ## What I'm working on
 
 - **Quantum ML:** QAOA-based feature selection with PennyLane and sample-efficiency experiments
-- **Quantum Algorithms:** Simon's Algorithm on IBM Quantum hardware using Qiskit
 - **Machine Learning:** Deep learning, computer vision, model evaluation, and data pipelines
 - **Software & Data:** Python automation, SQL, APIs, analytics applications, and full-stack projects
 
