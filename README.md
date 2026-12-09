@@ -2,8 +2,6 @@
 
 Computer Science student at **Wilfrid Laurier University** with a minor in **Economics**, focused on **quantum computing, machine learning, and data-driven software**.
 
-I currently conduct undergraduate research in quantum computing and machine learning under **Dr. Shohini Ghose**, exploring quantum-assisted feature selection and QML sample efficiency.
-
 ## What I'm working on
 
 - **Quantum ML:** QAOA-based feature selection with PennyLane and sample-efficiency experiments
